@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập Advanced Front-End - Danh Sách Bài</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .hero-header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 3.5rem 0;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .card {
+            border: none;
+            border-radius: 12px;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            height: 100%;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+        .badge-custom {
+            font-size: 0.8rem;
+            padding: 0.4em 0.8em;
+            border-radius: 20px;
+        }
+        footer {
+            margin-top: auto;
+            padding: 1.5rem 0;
+            background-color: #ffffff;
+            border-top: 1px solid #e9ecef;
+            color: #6c757d;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero-header text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold mb-2">Bài Tập Advanced Front-End</h1>
+            <p class="lead mb-0 opacity-75">Tổng hợp các bài thực hành Responsive Web Design, Bootstrap Grid & Flexbox</p>
+        </div>
+    </header>
+
+    <main class="container mb-5">
+        <div class="row g-4">
+            <!-- Bài 1 -->
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-primary badge-custom">CSS Media Queries</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Bài 1: Tạo Responsive Cơ Bản</h5>
+                        <p class="card-text text-muted flex-grow-1">
+                            Thực hành chia bố cục 2 cột (Left/Right) kết hợp <code>@media</code> queries cho các kích thước màn hình khác nhau, chế độ in (<code>print</code>) và thẻ <code>&lt;picture&gt;</code>.
+                        </p>
+                        <a href="Bai1.html" class="btn btn-outline-primary w-100 mt-3 fw-semibold">Xem bài làm &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bài 2 -->
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-info text-dark badge-custom">Bootstrap 5 Grid</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Bài 2: Hệ Thống Lưới Bootstrap</h5>
+                        <p class="card-text text-muted flex-grow-1">
+                            Xây dựng bố cục trang web chuẩn gồm Header, Left Menu, Content, Right Sidebar và Footer bằng hệ thống 12 cột của Bootstrap (<code>col-md-*</code>, <code>col-sm-*</code>).
+                        </p>
+                        <a href="bootstrap1.html" class="btn btn-outline-info w-100 mt-3 fw-semibold text-dark">Xem bài làm &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bài 3 -->
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-success badge-custom">CSS Flexbox</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Bài 3: Responsive Flexbox Layout</h5>
+                        <p class="card-text text-muted flex-grow-1">
+                            Thiết kế bố cục linh hoạt với <code>display: flex</code>, tự động xuống dòng (<code>flex-wrap</code>) và chuyển thành dạng cột dọc trên màn hình nhỏ (dưới 600px).
+                        </p>
+                        <a href="Flexbox1.html" class="btn btn-outline-success w-100 mt-3 fw-semibold">Xem bài làm &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center">
+        <div class="container">
+            <small>Repository: <strong>trinhpham2401 / Baitap-Ad-Fe</strong> &bull; GitHub Pages</small>
+        </div>
+    </footer>
+
+</body>
+</html>
